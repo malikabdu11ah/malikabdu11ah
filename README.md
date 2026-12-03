@@ -50,3 +50,8 @@
 ## Currently
 
 Building AlgoMinds' Shopify + AI practice and partner programme. Open to Shopify Plus builds, store audits and AI chatbot projects — DM on LinkedIn or email.
+
+## Organisation
+
+Founder of **[AlgoMinds](https://github.com/algominds-ltd)** — our company organisation on GitHub (domain-verified: algominds.live). Client work and company projects live there.
+
