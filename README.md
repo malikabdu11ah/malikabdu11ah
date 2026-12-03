@@ -12,6 +12,15 @@
 
 ---
 
+## Highlights
+
+<p>
+  <img src="https://img.shields.io/badge/Founder%20at-AlgoMinds-0e1512?style=for-the-badge" alt="Founder at AlgoMinds">
+  <img src="https://img.shields.io/badge/Est.-2023-0e1512?style=for-the-badge" alt="Est. 2023">
+  <img src="https://img.shields.io/badge/Client%20store%20proof-10K%20orders%20in%20month%20one-C9A227?style=for-the-badge" alt="Client store proof: 10K orders in month one">
+  <img src="https://komarev.com/ghpvc/?username=malikabdu11ah&label=Profile%20views&color=0e1512&style=for-the-badge" alt="Profile views">
+</p>
+
 ## What we do
 
 **Shopify & Shopify Plus** — Custom themes, checkout extensibility, migrations, CRO audits, speed optimisation.
