@@ -40,13 +40,6 @@
 - A Shopify store we built did **10,000 orders in its first month**.
 - Founded **AlgoMinds in 2023** — London · Lahore · Canada.
 
-## GitHub stats
-
-<p>
-  <img height="160" src="https://github-readme-stats-sigma-five.vercel.app/api?username=malikabdu11ah&show_icons=true&theme=tokyonight" alt="GitHub stats">
-  <img height="160" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=malikabdu11ah&layout=compact&theme=tokyonight" alt="Top languages">
-</p>
-
 ## Currently
 
 Building AlgoMinds' Shopify + AI practice and partner programme. Open to Shopify Plus builds, store audits and AI chatbot projects — DM on LinkedIn or email.
