@@ -55,3 +55,4 @@ Building AlgoMinds' Shopify + AI practice and partner programme. Open to Shopify
 
 Founder of **[AlgoMinds](https://github.com/algominds-ltd)** — our company organisation on GitHub (domain-verified: algominds.live). Client work and company projects live there.
 
+More detail: [Projects](PROJECTS.md)
