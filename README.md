@@ -1,7 +1,5 @@
-![Malik Abdullah — Founder & CEO, AlgoMinds](banner.webp)
-
 <h1 align="center">Malik Abdullah</h1>
-<p align="center"><b>Founder &amp; CEO — AlgoMinds</b> · London · Lahore · Canada</p>
+<p align="center"><b>Founder at AlgoMinds</b></p>
 <p align="center">We build Shopify &amp; Shopify Plus stores, custom web apps, SaaS platforms and AI automation for growing brands.</p>
 
 <p align="center">
@@ -38,7 +36,7 @@
 ## Proof, not promises
 
 - A Shopify store we built did **10,000 orders in its first month**.
-- Founded **AlgoMinds in 2023** — London · Lahore · Canada.
+- Founded **AlgoMinds in 2023**.
 
 ## Currently
 
