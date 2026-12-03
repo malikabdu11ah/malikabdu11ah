@@ -1,29 +1,52 @@
-# Hi, I'm Malik Abdullah
+![Malik Abdullah — Founder & CEO, AlgoMinds](banner.webp)
 
-**Founder & CEO @ AlgoMinds** — a software company in London, Lahore and Canada.
+<h1 align="center">Malik Abdullah</h1>
+<p align="center"><b>Founder &amp; CEO — AlgoMinds</b> · London · Lahore · Canada</p>
+<p align="center">We build Shopify &amp; Shopify Plus stores, custom web apps, SaaS platforms and AI automation for growing brands.</p>
 
-We build **Shopify & Shopify Plus stores, custom web apps, SaaS platforms and AI automation** for growing brands.
+<p align="center">
+  <a href="https://algominds.live"><img src="https://img.shields.io/badge/Website-algominds.live-0e1512?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/malikabdullahalgominds/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.fiverr.com/malik_abdu11ah"><img src="https://img.shields.io/badge/Fiverr-Hire%20me-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"></a>
+  <a href="https://www.upwork.com/freelancers/~01acf62c46e0725457"><img src="https://img.shields.io/badge/Upwork-Hire%20me-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"></a>
+  <a href="mailto:malikabdullah@algominds.live"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-## What I do
+---
 
-- Shopify / Shopify Plus — custom themes, checkout extensibility, migrations, CRO audits, speed optimisation
-- Custom software & SaaS — React, Next.js, Node.js, TypeScript, Astro
-- AI apps & automation — AI chatbots, RAG, LangChain, n8n, OpenAI
+## What we do
+
+**Shopify & Shopify Plus** — Custom themes, checkout extensibility, migrations, CRO audits, speed optimisation.
+
+**Custom software & SaaS** — React, Next.js, Node.js, TypeScript, Astro.
+
+**AI apps & automation** — AI chatbots, RAG, LangChain, n8n, OpenAI.
+
+## Tech I work with
+
+<p>
+  <img src="https://img.shields.io/badge/Shopify-95BF47?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain">
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
+</p>
 
 ## Proof, not promises
 
-- A Shopify store we built did **10,000 orders in its first month**
-- Founded AlgoMinds in 2023 — London · Lahore · Canada
+- A Shopify store we built did **10,000 orders in its first month**.
+- Founded **AlgoMinds in 2023** — London · Lahore · Canada.
 
-## Find me
+## GitHub stats
 
-- Website: https://algominds.live
-- LinkedIn: https://www.linkedin.com/in/malikabdullahalgominds
-- Fiverr: https://www.fiverr.com/malik_abdu11ah
-- Upwork: https://www.upwork.com/freelancers/~01acf62c46e0725457
-- Email: malikabdullah@algominds.live
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=malikabdu11ah&show_icons=true&theme=tokyonight" alt="GitHub stats">
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=malikabdu11ah&layout=compact&theme=tokyonight" alt="Top languages">
+</p>
 
 ## Currently
 
-- Building AlgoMinds' Shopify + AI practice and its partner programme
-- Open to Shopify Plus builds, store audits and AI chatbot projects — DM me on LinkedIn or email
+Building AlgoMinds' Shopify + AI practice and partner programme. Open to Shopify Plus builds, store audits and AI chatbot projects — DM on LinkedIn or email.
