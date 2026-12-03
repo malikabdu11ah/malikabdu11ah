@@ -43,8 +43,8 @@
 ## GitHub stats
 
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=malikabdu11ah&show_icons=true&theme=tokyonight" alt="GitHub stats">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=malikabdu11ah&layout=compact&theme=tokyonight" alt="Top languages">
+  <img height="160" src="https://github-readme-stats-sigma-five.vercel.app/api?username=malikabdu11ah&show_icons=true&theme=tokyonight" alt="GitHub stats">
+  <img height="160" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=malikabdu11ah&layout=compact&theme=tokyonight" alt="Top languages">
 </p>
 
 ## Currently
